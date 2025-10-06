@@ -1,1 +1,23 @@
-Write your pseudo-code in this file and delete this sentence.
+function NumSpaces(lineNumber)
+    {
+        return = lineNumber - 1
+    }
+
+function NumDrawChars(lineNumber, triangleHeight)
+    {
+        return = 1 + 2 * (triangleHeight - lineNumber)
+    }
+
+Procedure PrintNumChars(numCharsToDraw, drawingChar)
+    {
+        for char in range(numCharsToDraw)
+            write(drawingChar)
+    }
+
+Procedure DrawTriangleLine(lineNumber, height, drawingCharacter)
+    {
+        numSpaces = NumSpaces(lineNumber)
+        numChars = NumDrawChars(lineNumber, height)
+        PrintNumChars(numSpaces, " ")
+        PrintNumChars(numChars, drawingCharacter)
+    }
