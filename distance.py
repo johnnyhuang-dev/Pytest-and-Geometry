@@ -3,7 +3,7 @@ import math
 def euclidean_distance(x1, y1, x2, y2):
     """This function returns the Euclidean distance between the points
     (x1, y1) and (x2, y2)."""
-    solution = ((x2 - x1)**2 + (y2 - y1)**2)**(1/2)
+    solution = math.sqrt((x2 - x1)**2 + (y2 - y1)**2)
     return solution
     # Replace this comment with your solution.
 

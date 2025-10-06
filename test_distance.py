@@ -20,5 +20,26 @@ def test_euclidean_distance_positive_coordinates():
     # are approximations and we can have values close to the 
     # mathematically expected result but not be exactly equal.
     # Details: https://docs.pytest.org/en/stable/reference/reference.html#pytest-approx
-    assert result == pytest.approx(expected_result)    
+    assert result == pytest.approx(expected_result)
 
+def test_euclidean_distance_negative_coordinates():
+    x1 = -1
+    y1 = 1
+    x2 = 4
+    y2 = -5
+    expected_result = math.sqrt(25+36)    
+
+    result = euclidean_distance(x1, y1, x2, y2)
+
+    assert result == pytest.approx(expected_result)
+
+def test_euclidean_distance_same_point():
+    x1 = 1
+    y1 = 2
+    x2 = 1
+    y2 = 2
+    expected_result = math.sqrt(0+0)    
+
+    result = euclidean_distance(x1, y1, x2, y2)
+
+    assert result == pytest.approx(expected_result)
