@@ -4,7 +4,10 @@ def is_palindrome( word ):
     a string and return True if the string is a palindrome and 
     False if it is not. 
     """
-    # Replace this comment with your solution.
+    for char in range(len(word)):
+        if word[char] != word[len(word) - 1 - char]:
+            return False
+    return True
     
 
 def main():
