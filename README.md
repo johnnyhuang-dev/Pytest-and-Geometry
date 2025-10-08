@@ -18,8 +18,8 @@ I received the following help, assistance, or any ideas from
 classmates, other knowledgeable people, books or non-course 
 websites (please include a description of discussions with 
 the TA or the instructor):
-
-
+I received assistance from WEEF TA (Kate) and Marcus Chuthamsatid on Exercise 2 and Problem 1.
+They helped me understand the patterns and guided me through a potential solution to each one.
 
 
 Record of Giving Assistance to Others
@@ -27,7 +27,8 @@ Record of Giving Assistance to Others
 I gave the following help, assistance, or ideas to the following
 classmates (please describe what assistance to whom was given 
 by you):
-
+I gave some help to Marcus Chuthamsatid in Exercise 2 and Problem 1 in thinking through potential
+ways of analyzing the patterns to solve them.
 
 
 Declaration
